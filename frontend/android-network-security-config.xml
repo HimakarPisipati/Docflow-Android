@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Place at: android/app/src/main/res/xml/network_security_config.xml
+  Reference in AndroidManifest.xml <application android:networkSecurityConfig="@xml/network_security_config" ...>
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

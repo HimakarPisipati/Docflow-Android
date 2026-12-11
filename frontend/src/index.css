@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+  }
+  body { background:#0b0f19; color:#f3f6ff; font-family:Inter,Roboto,system-ui,sans-serif; }
+  button:not(:disabled) { cursor:pointer; }
+  button:focus-visible { outline:2px solid #93c5fd; outline-offset:3px; }
+  h1 { font-size:clamp(1.65rem,4vw,2.2rem); font-weight:750; letter-spacing:-.035em; }
+  h2 { font-size:1.22rem; font-weight:720; letter-spacing:-.025em; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-[960px] px-4 sm:px-7; }
+  .top { @apply border-b border-[#253248] bg-[#101624]; padding-top:env(safe-area-inset-top); }
+  .brand,.tool-icon,.success { @apply grid shrink-0 place-items-center rounded-xl; }
+  .brand { @apply size-10 bg-blue-600 text-white; }
+  .tool-icon { @apply size-11 border border-[#35558a] bg-[#20385e] text-[#a6caff]; }
+  .success { @apply size-24 rounded-3xl border border-emerald-800 bg-[#12332c] text-[#6ee7b7]; }
+  .pill { @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-[#255343] bg-[#102a23] px-2 py-1.5 text-xs font-semibold text-[#81ebbc] sm:px-3; }
+  .status-dot { @apply size-1.5 rounded-full bg-[#10b981]; }
+  .icon-button { @apply grid size-11 shrink-0 place-items-center rounded-xl text-[#bccbe4] hover:bg-[#2b3b55]; }
+  .hero { background:linear-gradient(106deg,#14233e,#1a3156 72%,#122442); }
+  .eyebrow { @apply text-sm font-bold tracking-[.14em] text-[#a9caff]; }
+  .surface { @apply rounded-2xl border border-[#334155] bg-[#1e293b]; }
+  .muted { @apply text-sm text-[#b8c5da]; }
+  .paper { @apply block h-auto w-full rounded-sm shadow-md; }
+  .dock { @apply sticky bottom-0 border-t border-[#253248] bg-[#0b0f19] pt-3; padding-bottom:max(14px,env(safe-area-inset-bottom)); }
+  .primary,.secondary { @apply flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-[15px] font-bold; }
+  .primary { @apply bg-[#3b82f6] text-[#081323] hover:bg-blue-400 disabled:cursor-not-allowed disabled:bg-slate-700 disabled:text-slate-200; }
+  .secondary { @apply border border-[#415574] bg-[#1e293b] text-[#e4eeff] hover:bg-[#2a3b56]; }
+  .page-num,.page-check { @apply absolute top-2 grid min-h-6 min-w-6 place-items-center rounded-full border border-[#6b82a6] bg-[#15233a] px-1 text-xs font-bold; }
+  .page-num { @apply left-2; } .page-check { @apply right-2; }
+  .overlay { @apply fixed inset-0 z-20 flex items-end justify-center bg-black/65 p-4 sm:items-center; padding-bottom:max(16px,env(safe-area-inset-bottom)); }
+  .modal { @apply w-full max-w-md rounded-3xl border border-[#415574] bg-[#1e293b] p-6; }
+}

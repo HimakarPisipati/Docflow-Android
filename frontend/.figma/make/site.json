@@ -1,0 +1,10 @@
+{
+  "description": "Manage PDFs offline with tools to merge, split, compress, organize, convert images, and extract text—keeping documents private on your device.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
